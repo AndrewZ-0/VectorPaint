@@ -1,0 +1,40 @@
+{
+    "currOpenfile": "/Users/andrewzhang/ANDREW/School/A levels/CS/pjt/vectorpaint/forMrKing/demo_image.avff",
+    "defaultSetDimentions": [
+        600,
+        900
+    ],
+    "autosave": true,
+    "mode": "text",
+    "currFillColour": "#ff00ff",
+    "customFillColours": [
+        "#ff00ff",
+        "#ffffff",
+        "#ffff00",
+        "#ff0000",
+        "#ff9800",
+        "#00ffff",
+        "#00ff00"
+    ],
+    "currOutlineColour": "#ff0000",
+    "customOutlineColours": [
+        "#ff0000",
+        "#00ff00",
+        "#9900ff",
+        "#00ffff"
+    ],
+    "currTextColour": "#0000ff",
+    "customTextColours": [
+        "#0000ff",
+        "#ff00ff",
+        "#ff0000",
+        "#00ff00",
+        "#00ffff",
+        "#000000",
+        "#980000"
+    ],
+    "currThickness": 7,
+    "currFontFamily": "Hei",
+    "currFontsize": 8,
+    "canvasScaleFactor": 1.0
+}

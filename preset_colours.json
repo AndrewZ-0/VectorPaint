@@ -1,0 +1,23 @@
+{
+    "black": "#000000", 
+    "dark grey 4": "#434343", 
+    "dark grey 3": "#666666",
+    "dark grey 2": "#999999", 
+    "dark grey 1": "#b7b7b7",
+    "grey": "#cccccc", 
+    "light grey 1": "#d9d9d9", 
+    "light grey 2": "#efefef", 
+    "light grey 3": "#f3f3f3",
+    "white": "#ffffff", 
+    
+    "red berry": "#980000", 
+    "red": "#ff0000", 
+    "orange": "#ff9800", 
+    "yellow": "#ffff00", 
+    "green": "#00ff00", 
+    "cyran": "#00ffff",
+    "cornflower blue": "#4a86e8", 
+    "blue": "#0000ff", 
+    "purple": "#9900ff", 
+    "magenta": "#ff00ff"
+}
